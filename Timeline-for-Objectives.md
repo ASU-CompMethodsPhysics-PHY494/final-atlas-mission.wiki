@@ -2,7 +2,7 @@ Welcome to the final-atlas-mission wiki!
 
 Just like for the midterm project we should have a timeline of when we want to finish each of the objectives for the ATLAS Mission.  We can modify these in the future but here's a list of the objectives (taken from the proposal pdf) and possible timeframes for completing them:
 
-1. (Wed. 4/13) ~~Gather the required equations that govern gravitional interactions, as well as NASA HORIZENS data~~ Done
+1. (Wed. 4/13) ~~Gather the required equations that govern gravitional interactions, as well as NASA HORIZENS data~~ *Done*
 
 2. (T. 4/19) Simulate non-negligable bodies' (i.e. Venus through Saturn) movement with respect to one another around sun
 
