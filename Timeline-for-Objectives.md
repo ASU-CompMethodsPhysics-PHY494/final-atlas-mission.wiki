@@ -4,7 +4,7 @@ Just like for the midterm project we should have a timeline of when we want to f
 
 1. **Done** (Wed. 4/13) ~~Gather the required equations that govern gravitional interactions, as well as NASA HORIZENS data~~
 
-2. (T. 4/19) Simulate non-negligable bodies' (i.e. Venus through Saturn) movement with respect to one another around sun
+2. **Done** (T. 4/19) ~~Simulate non-negligable bodies' (i.e. Venus through Saturn) movement with respect to one another around sun~~
 
 3. (Fri. 4/22) Simulate motion of spacecraft on its given trajectory. This also includes varying parameters to minimze    energy
 
