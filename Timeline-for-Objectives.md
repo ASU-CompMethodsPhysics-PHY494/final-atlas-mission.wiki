@@ -20,4 +20,4 @@ As we begin to harvest the fruits of our labor, we must not forget that waits to
 
 2. (Wed. 5/4) Submit poster PDF, `poster/poster.pdf`, by 11:59 pm.
 
-3. (Thu. 5/5) `DAY OF RECKONING`. Poster Symposium 11:30 am -2:00 pm. 
+3. (Thu. 5/5) **DAY OF RECKONING**. Poster Symposium 11:30 am -2:00 pm. 
