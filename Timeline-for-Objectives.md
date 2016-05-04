@@ -2,7 +2,7 @@ Welcome to the final-atlas-mission wiki!
 ***
 ## Final's Week is Upon Us!
 
-As we begin to harvest the fruits of our labor, we must not forget that waits to be accomplished...
+As we begin to harvest the fruits of our labor, we must not forget that which waits to be accomplished...
 
 1. (Tue. 5/3) Submit abstract & contributions, `poster/abstract.txt`, by 11:59 pm.
 
